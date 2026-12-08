@@ -29,9 +29,10 @@ from st3 import (
     parse_st3,
 )
 from tolerant_midi import read_midi
+from mk1 import Mk1Error, decode_mk1
 
 MUSICXML_SUFFIXES = {".musicxml", ".mxl", ".xml"}
-SUPPORTED_SUFFIXES = {".st3", ".kar", ".mid", ".midi"} | MUSICXML_SUFFIXES
+SUPPORTED_SUFFIXES = {".st3", ".mk1", ".kar", ".mid", ".midi"} | MUSICXML_SUFFIXES
 MAX_KAR_LINE_CHARS = 42
 # A track this many times longer than the typical one is corrupt data, not music.
 RUNAWAY_TRACK_FACTOR = 5
@@ -186,6 +187,12 @@ def load_song(path: str | Path) -> Song:
         return _build_song(
             path, decoded.midi, decoded.title, clean_singer(decoded.singer), decoded.lyrics, decoded.sync
         )
+
+    if suffix == ".mk1":
+        try:
+            data = decode_mk1(data)  # A Cante .mk1 wraps a standard Soft Karaoke file.
+        except Mk1Error as exc:
+            raise SongError(str(exc)) from exc
 
     try:
         midi = read_midi(data)

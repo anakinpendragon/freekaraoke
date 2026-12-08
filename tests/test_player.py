@@ -2453,7 +2453,7 @@ def test_large_interface_letters_move_controls_to_their_own_row(window, qapp):
 
 PROJECT = Path(__file__).resolve().parent.parent
 TRANSLATED_MODULES = [
-    "player.py", "song.py", "synth.py", "st3.py", "kar.py", "song_list_pdf.py",
+    "player.py", "song.py", "synth.py", "st3.py", "mk1.py", "kar.py", "song_list_pdf.py",
     "conversor.py", "st3_writer.py", "tolerant_midi.py", "app.py",
 ]
 

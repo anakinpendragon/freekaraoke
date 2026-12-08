@@ -14,7 +14,7 @@ ENGLISH = "en"
 WINDOWS_PORTUGUESE_LANGUAGE = 0x16
 
 TRANSLATIONS = {
-    "Músicas de karaokê (*.st3 *.ST3 *.St3 *.kar *.KAR *.mid *.MID *.midi *.musicxml *.mxl *.xml);;Todos os arquivos (*)": "Karaoke songs (*.st3 *.ST3 *.St3 *.kar *.KAR *.mid *.MID *.midi *.musicxml *.mxl *.xml);;All files (*)",
+    "Músicas de karaokê (*.st3 *.ST3 *.St3 *.mk1 *.MK1 *.Mk1 *.kar *.KAR *.mid *.MID *.midi *.musicxml *.mxl *.xml);;Todos os arquivos (*)": "Karaoke songs (*.st3 *.ST3 *.St3 *.mk1 *.MK1 *.Mk1 *.kar *.KAR *.mid *.MID *.midi *.musicxml *.mxl *.xml);;All files (*)",
     "Todos os cantores": "All singers",
     "Sua nota": "Your score",
     "Videokê": "FreeKaraoke",
@@ -110,6 +110,14 @@ TRANSLATIONS = {
     "Formato não suportado: {0}.": "Unsupported format: {0}.",
     "Não consegui abrir o arquivo: {0}": "Could not open the file: {0}",
     "Arquivo MIDI inválido: {0}": "Invalid MIDI file: {0}",
+    "Não é um arquivo .mk1 válido.": "Not a valid .mk1 file.",
+    "Formato .mk1 inesperado (sem criptografia).": "Unexpected .mk1 format (not encrypted).",
+    "Compressão .mk1 não suportada: {0}": "Unsupported .mk1 compression: {0}",
+    "Arquivo .mk1 truncado.": "Truncated .mk1 file.",
+    "Senha .mk1 incorreta ou arquivo corrompido.": "Wrong .mk1 password or corrupted file.",
+    "Não consegui descomprimir o .mk1: {0}": "Could not decompress the .mk1: {0}",
+    "Tamanho do .mk1 descomprimido inesperado.": "Unexpected decompressed .mk1 size.",
+    "Verificação de integridade do .mk1 falhou.": "The .mk1 integrity check failed.",
     "O arquivo não tem notas para tocar.": "The file has no notes to play.",
     "A biblioteca FluidSynth não foi encontrada.": "The FluidSynth library was not found.",
     "Não consegui iniciar o sintetizador.": "Could not start the synthesizer.",

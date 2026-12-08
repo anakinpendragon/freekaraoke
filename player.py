@@ -95,7 +95,7 @@ TEMPO_STEP = 0.05
 TEMPO_MIN = 0.5
 TEMPO_MAX = 1.5
 FILE_FILTER = (
-    tr("Músicas de karaokê (*.st3 *.ST3 *.St3 *.kar *.KAR *.mid *.MID *.midi *.musicxml *.mxl *.xml);;Todos os arquivos (*)")
+    tr("Músicas de karaokê (*.st3 *.ST3 *.St3 *.mk1 *.MK1 *.Mk1 *.kar *.KAR *.mid *.MID *.midi *.musicxml *.mxl *.xml);;Todos os arquivos (*)")
 )
 
 BACKGROUND = QColor("#10131a")
