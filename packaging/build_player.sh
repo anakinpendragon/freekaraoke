@@ -112,7 +112,7 @@ docker run --rm -v "$APPDIR/usr/lib:/out" "$LIBRARY_DISTRO" bash -euc '
 
 APP="$APPDIR/usr/app"
 mkdir -p "$APP/soundfonts"
-cp "$ROOT"/{player,background,catalog,conversor,i18n,kar,library,recorder,score,self_test,song,song_list_pdf,st3,st3_writer,synth,theme,tolerant_midi}.py "$APP/"
+cp "$ROOT"/{player,background,catalog,conversor,i18n,kar,library,mk1,recorder,score,self_test,song,song_list_pdf,st3,st3_writer,synth,theme,tolerant_midi}.py "$APP/"
 cp -r "$ROOT/fonts" "$ROOT/icons" "$APP/"
 cp "$ROOT/soundfonts/FluidR3_GM.sf2" "$ROOT/soundfonts/FluidR3_GM.copyright.txt" "$APP/soundfonts/"
 cp "$ROOT/LICENSE" "$ROOT/README.md" "$APP/"
